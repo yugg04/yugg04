@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="yug-khatri-name.svg" alt="Yug Khatri" width="900">
+$$ \color{#B45309}{\textsf{\Huge Yug\ Khatri}} $$
 
-<p><strong>Computer Engineering Student &nbsp;|&nbsp; AI / ML Developer</strong></p>
+**Computer Engineering Student | AI / ML Developer**
 
-<p>Gandhinagar, Gujarat, India &nbsp;·&nbsp; Open to internships and collaborations</p>
+Gandhinagar, Gujarat, India · Open to internships and collaborations
 
-<p>I make AI feel human. I build practical AI applications with LLMs, RAG, NLP, and backend services.</p>
+I make AI feel human. I build practical AI applications with LLMs, RAG, NLP, and backend services.
 
 <a href="https://yugkhatri04.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-B45309?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/yug04/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -18,31 +18,18 @@
 
 ---
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
-### About
+## About
 
 I am a Computer Engineering student focused on artificial intelligence, machine learning, and generative AI. I build practical AI applications with machine learning, natural language processing, large language models, retrieval-augmented generation, vector embeddings, semantic search, and document intelligence.
 
 My work is about turning AI concepts into usable, real world applications by combining models, data, retrieval systems, and backend services.
 
-</td>
-<td width="40%" valign="top">
-
 ### At a glance
 
-|  |  |
-|---|---|
-| **Based in** | Gandhinagar, Gujarat, India |
-| **Focus** | AI / ML, RAG, FastAPI |
-| **Open to** | Internships, Remote |
-| **Currently** | Building and learning in public |
-
-</td>
-</tr>
-</table>
+- **Based in:** Gandhinagar, Gujarat, India
+- **Focus:** AI / ML, RAG, FastAPI
+- **Open to:** Internships, Remote
+- **Currently:** Building and learning in public
 
 ---
 
@@ -59,10 +46,6 @@ My work is about turning AI concepts into usable, real world applications by com
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### [Ragora AI](https://github.com/yugg04/ragora-ai)
 
 Enterprise RAG platform for intelligent document search and conversational AI, with semantic retrieval, multi document processing, and streaming responses.
@@ -70,9 +53,6 @@ Enterprise RAG platform for intelligent document search and conversational AI, w
 `Python` `FastAPI` `LangChain` `ChromaDB` `Next.js` `Docker`
 
 [Live](https://ragora-ai.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
 
 ### [Docnify RAG Reader](https://github.com/yugg04/Docnify-RAG-Reader)
 
@@ -82,19 +62,11 @@ AI PDF assistant. Upload a PDF and ask questions in natural language, with conte
 
 [Live](https://docnify-rag-reader-04.streamlit.app/)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [TenderNova](https://github.com/yugg04/TenderNova)
 
 AI powered tender intelligence and procurement platform. Analyses tender documents and supports procurement decisions with document extraction, RAG chat, tender comparison, and AI proposal generation.
 
 `Spring Boot` `PostgreSQL` `Mistral AI` `RAG` `Vector Search`
-
-</td>
-<td width="50%" valign="top">
 
 ### [NeuroPulse](https://github.com/yugg04/NeuroPulse-Ai-powered-emotion-sense)
 
@@ -103,10 +75,6 @@ AI emotion sense. Detects human emotions from text with TF-IDF and logistic regr
 `Python` `scikit-learn` `NLTK` `Streamlit`
 
 [Live](https://neuropulse-ai-powered-emotion-sense-yk.streamlit.app/)
-
-</td>
-</tr>
-</table>
 
 ### All Projects
 
@@ -195,7 +163,7 @@ Coding profile: [LeetCode - yug_209](https://leetcode.com/u/yug_209/)
 
 <div align="center">
 
-[Portfolio](https://yugkhatri04.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/yug04/) &nbsp;·&nbsp; [GitHub](https://github.com/yugg04) &nbsp;·&nbsp; [Email](mailto:yugkhatri209@gmail.com)
+[Portfolio](https://yugkhatri04.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yug04/) · [GitHub](https://github.com/yugg04) · [Email](mailto:yugkhatri209@gmail.com)
 
 If you have an internship, an AI collaboration, or a project to discuss, reach out by email or LinkedIn.
 
