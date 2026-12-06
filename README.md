@@ -63,7 +63,7 @@ My work is about turning AI concepts into usable, real world applications by com
 <tr>
 <td width="50%" valign="top">
 
-[![Ragora AI](https://github-readme-stats.vercel.app/api/pin/?username=yugg04&repo=ragora-ai&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309)](https://github.com/yugg04/ragora-ai)
+### [Ragora AI](https://github.com/yugg04/ragora-ai)
 
 Enterprise RAG platform for intelligent document search and conversational AI, with semantic retrieval, multi document processing, and streaming responses.
 
@@ -74,7 +74,7 @@ Enterprise RAG platform for intelligent document search and conversational AI, w
 </td>
 <td width="50%" valign="top">
 
-[![Docnify RAG Reader](https://github-readme-stats.vercel.app/api/pin/?username=yugg04&repo=Docnify-RAG-Reader&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309)](https://github.com/yugg04/Docnify-RAG-Reader)
+### [Docnify RAG Reader](https://github.com/yugg04/Docnify-RAG-Reader)
 
 AI PDF assistant. Upload a PDF and ask questions in natural language, with context aware answers and source visibility.
 
@@ -87,7 +87,7 @@ AI PDF assistant. Upload a PDF and ask questions in natural language, with conte
 <tr>
 <td width="50%" valign="top">
 
-[![TenderNova](https://github-readme-stats.vercel.app/api/pin/?username=yugg04&repo=TenderNova&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309)](https://github.com/yugg04/TenderNova)
+### [TenderNova](https://github.com/yugg04/TenderNova)
 
 AI powered tender intelligence and procurement platform. Analyses tender documents and supports procurement decisions with document extraction, RAG chat, tender comparison, and AI proposal generation.
 
@@ -96,7 +96,7 @@ AI powered tender intelligence and procurement platform. Analyses tender documen
 </td>
 <td width="50%" valign="top">
 
-[![NeuroPulse](https://github-readme-stats.vercel.app/api/pin/?username=yugg04&repo=NeuroPulse-Ai-powered-emotion-sense&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309)](https://github.com/yugg04/NeuroPulse-Ai-powered-emotion-sense)
+### [NeuroPulse](https://github.com/yugg04/NeuroPulse-Ai-powered-emotion-sense)
 
 AI emotion sense. Detects human emotions from text with TF-IDF and logistic regression, with real time predictions.
 
@@ -182,12 +182,12 @@ Tender Document / PDF
 
 ## GitHub Activity
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=yugg04&show_icons=true&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309" alt="Yug Khatri GitHub Stats" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yugg04&layout=compact&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937" alt="Top Languages" width="49%">
-
-</div>
+|  |  |
+|---|---|
+| **Projects** | 8 featured projects, plus internship and coursework repos |
+| **Main language** | Python |
+| **Focus** | AI / ML, RAG, FastAPI |
+| **Profile** | [github.com/yugg04](https://github.com/yugg04) |
 
 Coding profile: [LeetCode - yug_209](https://leetcode.com/u/yug_209/)
 
