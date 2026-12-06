@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 style="color: #B45309;">Yug Khatri</h1>
+<img src="yug-khatri-name.svg" alt="Yug Khatri" width="900">
 
 <p><strong>Computer Engineering Student &nbsp;|&nbsp; AI / ML Developer</strong></p>
 
