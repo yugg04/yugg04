@@ -1,365 +1,202 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0F172A,35:312E81,65:6D28D9,100:06B6D4&text=YUG%20KHATRI&fontSize=58&fontColor=ffffff&fontAlignY=40&animation=twinkling"/>
+<h1>Yug Khatri</h1>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=Computer+Engineering+Student;AI%2FML+Developer;Generative+AI+Developer;Machine+Learning+%7C+NLP;LLMs+%7C+RAG+%7C+Vector+Search;Building+Practical+AI+Applications"/>
+<p><strong>Computer Engineering Student &nbsp;|&nbsp; AI / ML Developer</strong></p>
 
-<br>
+<p>Gandhinagar, Gujarat, India &nbsp;·&nbsp; Open to internships and collaborations</p>
 
-<img src="https://komarev.com/ghpvc/?username=yugg04&style=for-the-badge&color=7C3AED"/>
+<p>I make AI feel human. I build practical AI applications with LLMs, RAG, NLP, and backend services.</p>
 
-<img src="https://img.shields.io/github/followers/yugg04?style=for-the-badge&color=6D28D9"/>
-
-<img src="https://img.shields.io/github/stars/yugg04?style=for-the-badge&color=0891B2"/>
-
-<br><br>
-
-<a href="https://yugkhatri04.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/yug04/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:yugkhatri209@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/yugg04">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://yugkhatri04.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-B45309?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/yug04/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/yugg04"><img src="https://img.shields.io/badge/GitHub-yugg04-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="mailto:yugkhatri209@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://leetcode.com/u/yug_209/"><img src="https://img.shields.io/badge/LeetCode-yug__209-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"></a>
 
 </div>
 
 ---
 
-# 🧠 About Me
+<table>
+<tr>
+<td width="60%" valign="top">
 
-Computer Engineering student focused on **Artificial Intelligence, Machine Learning, and Generative AI**.
+### About
 
-I build practical AI applications involving **Machine Learning, Natural Language Processing, Large Language Models, Retrieval-Augmented Generation, vector embeddings, semantic search, and document intelligence**.
+I am a Computer Engineering student focused on artificial intelligence, machine learning, and generative AI. I build practical AI applications with machine learning, natural language processing, large language models, retrieval-augmented generation, vector embeddings, semantic search, and document intelligence.
 
-My work focuses on turning AI concepts into **usable, real-world applications** by combining models, data, retrieval systems, and backend services.
+My work is about turning AI concepts into usable, real world applications by combining models, data, retrieval systems, and backend services.
 
----
+</td>
+<td width="40%" valign="top">
 
-# ⚙️ AI / ML Tech Stack
+### At a glance
 
-<div align="center">
+|  |  |
+|---|---|
+| **Based in** | Gandhinagar, Gujarat, India |
+| **Focus** | AI / ML, RAG, FastAPI |
+| **Open to** | Internships, Remote |
+| **Currently** | Building and learning in public |
 
-### 🐍 Programming
-
-<img src="https://skillicons.dev/icons?i=python"/>
-
-<br><br>
-
-### 🤖 Machine Learning
-
-`Scikit-Learn` • `Pandas` • `NumPy` • `Matplotlib`
-
-`Classification` • `Regression` • `Feature Engineering` • `Model Evaluation`
-
-<br>
-
-### ✨ Generative AI
-
-`Large Language Models` • `Mistral AI` • `LangChain`
-
-`RAG` • `Vector Embeddings` • `Semantic Search`
-
-`Prompt Engineering` • `Document AI` • `Context Retrieval`
-
-<br>
-
-### 💬 Natural Language Processing
-
-`Text Processing` • `Text Classification` • `Sentiment Analysis`
-
-`Embeddings` • `Semantic Retrieval` • `Context-Aware Generation`
-
-<br>
-
-### 🗃️ Data & AI Infrastructure
-
-`Vector Databases` • `ChromaDB` • `Document Processing`
-
-`REST APIs` • `PostgreSQL` • `MongoDB`
-
-<br>
-
-### 🛠️ Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode"/>
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-# 🚀 Featured Projects
+## Focus Areas
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=21&pause=900&color=7C3AED&center=true&vCenter=true&width=750&lines=Building+AI+Systems;Generative+AI+%2B+Machine+Learning;From+Models+to+Real+Applications"/>
-
-</div>
+| Area | What I do |
+|---|---|
+| **Generative AI and RAG** | LLMs, LangChain, Mistral AI, prompt engineering, document AI, context retrieval |
+| **Machine Learning** | Classification, regression, feature engineering, model evaluation |
+| **Natural Language Processing** | Text processing, text classification, sentiment analysis, embeddings, semantic retrieval |
+| **Backend and Data** | REST APIs, FastAPI, PostgreSQL, MongoDB, ChromaDB, vector databases, document processing |
 
 ---
 
-## 🏆 TenderNova
+## Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### AI-Powered Tender Intelligence & Procurement Platform
+[![Ragora AI](https://github-readme-stats.vercel.app/api/pin/?username=yugg04&repo=ragora-ai&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309)](https://github.com/yugg04/ragora-ai)
 
-<img src="https://img.shields.io/badge/AI%20%2B%20RAG-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM-MISTRAL-FF7000?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Vector%20Search-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Document%20AI-4F46E5?style=for-the-badge"/>
+Enterprise RAG platform for intelligent document search and conversational AI, with semantic retrieval, multi document processing, and streaming responses.
 
-</div>
+`Python` `FastAPI` `LangChain` `ChromaDB` `Next.js` `Docker`
 
-TenderNova is a full-stack **AI-powered tender intelligence platform** designed to analyze tender documents and support procurement decisions using **LLMs, RAG, semantic retrieval, embeddings, and document intelligence**.
+[Live](https://ragora-ai.vercel.app/)
 
-### 🧠 AI Capabilities
+</td>
+<td width="50%" valign="top">
 
-* 📄 Tender document processing
-* 🔍 Automatic tender information extraction
-* 🧠 Retrieval-Augmented Generation
-* 🔎 Semantic document retrieval
-* 💬 Document-aware AI chat
-* 📊 AI-powered tender comparison
-* ✍️ AI proposal generation
-* 🧩 Vector embeddings
-* 🤖 Mistral AI integration
-* 🔑 Multi-provider AI/API key failover
-* 📚 Context-aware answer generation
+[![Docnify RAG Reader](https://github-readme-stats.vercel.app/api/pin/?username=yugg04&repo=Docnify-RAG-Reader&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309)](https://github.com/yugg04/Docnify-RAG-Reader)
 
-### 🔥 RAG Pipeline
+AI PDF assistant. Upload a PDF and ask questions in natural language, with context aware answers and source visibility.
+
+`Python` `Streamlit` `LangChain` `Mistral AI` `ChromaDB`
+
+[Live](https://docnify-rag-reader-04.streamlit.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+[![TenderNova](https://github-readme-stats.vercel.app/api/pin/?username=yugg04&repo=TenderNova&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309)](https://github.com/yugg04/TenderNova)
+
+AI powered tender intelligence and procurement platform. Analyses tender documents and supports procurement decisions with document extraction, RAG chat, tender comparison, and AI proposal generation.
+
+`Spring Boot` `PostgreSQL` `Mistral AI` `RAG` `Vector Search`
+
+</td>
+<td width="50%" valign="top">
+
+[![NeuroPulse](https://github-readme-stats.vercel.app/api/pin/?username=yugg04&repo=NeuroPulse-Ai-powered-emotion-sense&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309)](https://github.com/yugg04/NeuroPulse-Ai-powered-emotion-sense)
+
+AI emotion sense. Detects human emotions from text with TF-IDF and logistic regression, with real time predictions.
+
+`Python` `scikit-learn` `NLTK` `Streamlit`
+
+[Live](https://neuropulse-ai-powered-emotion-sense-yk.streamlit.app/)
+
+</td>
+</tr>
+</table>
+
+### All Projects
+
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **TenderNova** | AI tender intelligence, document extraction, RAG chat, comparison, proposal generation | Spring Boot, PostgreSQL, Mistral AI, RAG, Vector Search, JWT, JPA/Hibernate | [Repository](https://github.com/yugg04/TenderNova) |
+| **Ragora AI** | Enterprise RAG platform, intelligent document search and conversational AI | Python, FastAPI, LangChain, ChromaDB, Next.js, Docker | [Repository](https://github.com/yugg04/ragora-ai) · [Live](https://ragora-ai.vercel.app/) |
+| **Docnify RAG Reader** | AI PDF assistant, ask questions to your documents in natural language | Python, Streamlit, LangChain, Mistral AI, ChromaDB | [Repository](https://github.com/yugg04/Docnify-RAG-Reader) · [Live](https://docnify-rag-reader-04.streamlit.app/) |
+| **Cinelexis** | GenAI movie data extractor, unstructured text to clean structured JSON | Python, LangChain, Mistral AI, Pydantic, Streamlit | [Repository](https://github.com/yugg04/cinelexis-movie-extractor) · [Live](https://cinelexis-movie-extractor-04.streamlit.app/) |
+| **Crop Recommendation** | ML crop selection from N, P, K, temperature, humidity, pH, and rainfall | Python, scikit-learn, React, Spring Boot | [Repository](https://github.com/yugg04/crop_recommendation_system) · [Live](https://agrosmart-iota.vercel.app/) |
+| **NeuroPulse** | Emotion classification and sentiment understanding from text | Python, scikit-learn, NLTK, Streamlit | [Repository](https://github.com/yugg04/NeuroPulse-Ai-powered-emotion-sense) · [Live](https://neuropulse-ai-powered-emotion-sense-yk.streamlit.app/) |
+| **Heart and Stroke Prediction** | Predicts heart disease or stroke risk from age, blood pressure, cholesterol, and heart rate | Python, scikit-learn, KNN, Streamlit | [Repository](https://github.com/yugg04/Heart_stroke_prediction) · [Live](https://heartstrokeprediction-yk.streamlit.app/) |
+| **Carelytics** | Full stack healthcare dashboard, patient records, BMI, health verdicts | Python, FastAPI, Render | [Repository](https://github.com/yugg04/Patient_management_system-Fastapi) · [Live](https://patient-management-system-fastapi-1.onrender.com/) |
+
+### How the RAG pipeline works
 
 ```text
-                  TENDER DOCUMENT
-                         │
-                         ▼
-                 Text Extraction
-                         │
-                         ▼
-                    Chunking
-                         │
-                         ▼
-                  Embeddings
-                         │
-                         ▼
-                 Vector Search
-                         │
-                         ▼
-                Relevant Context
-                         │
-                         ▼
-                   Mistral LLM
-                         │
-                         ▼
-               Contextual Response
+Tender Document / PDF
+  -> Text Extraction
+  -> Chunking
+  -> Embeddings
+  -> Vector Search
+  -> Relevant Context
+  -> Mistral LLM
+  -> Contextual Response
 ```
 
-### ⚙️ Supporting Technology
-
-`Spring Boot` • `PostgreSQL` • `REST APIs` • `JWT` • `JPA/Hibernate`
-
 ---
 
-## 🧠 Ragora AI
-
-### Retrieval-Augmented Generation Platform
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLM-2563EB?style=flat-square"/>
-
-AI-powered Retrieval-Augmented Generation application for intelligent document interaction and contextual question answering.
-
-### Highlights
-
-* Retrieval-Augmented Generation workflow
-* Semantic document retrieval
-* Vector-based knowledge retrieval
-* Context-aware LLM responses
-* Document understanding
-* Knowledge retrieval
-
-<a href="https://github.com/yugg04/Ragora-ai">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github"/>
-</a>
-
----
-
-## 📄 Docnify RAG Reader
-
-### AI-Powered PDF Assistant
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG-2563EB?style=flat-square"/>
-
-AI-powered PDF chat application that allows users to upload documents and interact with them using natural language.
-
-### 🔥 RAG Workflow
-
-```text
-PDF
- ↓
-Text Extraction
- ↓
-Chunking
- ↓
-Embeddings
- ↓
-ChromaDB
- ↓
-Semantic Retrieval
- ↓
-Relevant Context
- ↓
-LLM
- ↓
-Answer
-```
-
-### Highlights
-
-* PDF document processing
-* Vector embeddings
-* Semantic retrieval
-* Context-aware question answering
-* Conversational document interaction
-* RAG-based knowledge retrieval
-
-<a href="https://github.com/yugg04/Docnify-RAG-Reader">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github"/>
-</a>
-
----
-
-## 😊 NeuroPulse
-
-### AI-Powered Emotion Sense
-
-<img src="https://img.shields.io/badge/Machine%20Learning-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/NLP-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Emotion%20AI-0891B2?style=flat-square"/>
-
-Machine-learning application focused on **emotion classification and sentiment understanding**.
-
-### Highlights
-
-* Emotion classification
-* Sentiment analysis
-* NLP-based processing
-* Predictive emotion analysis
-* Human-centered AI application
-* Interactive AI workflow
-
-<a href="https://github.com/yugg04/NeuroPulse-Ai-powered-emotion-sense">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-181717?style=for-the-badge&logo=github"/>
-</a>
-
-
-# 📜 Certifications
+## Tech Stack
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/NPTEL-Python%20for%20Data%20Science-0056D2?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/IBM-Artificial%20Intelligence%20Fundamentals-052FAD?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/AICTE-AI%20%26%20ML%20Internship-7C3AED?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=python,git,github,docker,vscode" alt="Python, Git, GitHub, Docker, VS Code">
 
 </div>
 
----
-
-# 🧩 Coding Profile
-
-<div align="center">
-
-<a href="https://leetcode.com/u/yug_209/">
-
-<img src="https://img.shields.io/badge/LeetCode-yug__209-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-
-</a>
-
-<br><br>
-
-<img src="https://leetcard.jacoblin.cool/yug_209?theme=dark&font=baloo&ext=heatmap"/>
-
-</div>
+| Area | Technologies |
+|---|---|
+| Programming | Python, Java, JavaScript, HTML, CSS, SQL |
+| Machine Learning | scikit-learn, Pandas, NumPy, Matplotlib, TensorFlow |
+| Generative AI | LLMs, Mistral AI, LangChain, LangGraph, RAG, Vector Embeddings, Semantic Search, Prompt Engineering, AI Agents, Hugging Face |
+| NLP | Text Processing, Text Classification, Sentiment Analysis, Embeddings, Semantic Retrieval, Context Aware Generation |
+| Backend | FastAPI, Flask, Django, Streamlit, REST APIs |
+| Data and AI Infrastructure | ChromaDB, Vector Databases, Document Processing, PostgreSQL, MongoDB, MySQL |
+| Tools | Git, GitHub, Docker, VS Code, Postman, n8n |
 
 ---
 
+## Experience
 
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yugg04&theme=tokyo-night&hide_border=true&area=true&custom_title=Yug%20Khatri%20-%20Contribution%20Activity"/>
-
-</div>
-
----
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<h2>GitHub Activity</h2>
-
-<a href="https://github.com/yugg04">
-  <img src="https://github-readme-stats.vercel.app/api?username=yugg04&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" width="70%"/>
-</a>
-
-</div>
+| Year | Role | Organisation | Work |
+|---|---|---|---|
+| 2026 | Data Science Intern | Synent Technologies | Data science and development projects |
+| 2026 | AI/ML Intern | AICTE / Edunet | Emerging technologies: Agentic AI, Cyber Security, Quantum Computing |
+| 2026 | AI/ML Intern | Xipra Technology | Built and evaluated machine learning applications |
 
 ---
 
+## Certifications
+
+| Certification | Issuer | Year |
+|---|---|---|
+| Python for Data Science | NPTEL | 2025 |
+| Artificial Intelligence Fundamentals | IBM | 2026 |
+| AI and ML Internship | AICTE / Edunet Foundation | 2026 |
+| Getting Started with Artificial Intelligence | IBM SkillsBuild | 2026 |
+| Data Science Internship | Synent Technologies | 2026 |
+| Emerging Technologies Internship | Edunet Foundation x IBM SkillsBuild | 2026 |
+| The Ultimate Job Ready Data Science Course | CodeWithHarry | 2025 |
+
+---
+
+## GitHub Activity
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=19&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+AI+%2B+Machine+Learning+Systems;Generative+AI+%7C+RAG+%7C+NLP;Turning+Ideas+Into+Working+Applications"/>
+<img src="https://github-readme-stats.vercel.app/api?username=yugg04&show_icons=true&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937&icon_color=B45309" alt="Yug Khatri GitHub Stats" width="49%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yugg04&layout=compact&hide_border=true&bg_color=FEFDF8&title_color=B45309&text_color=1F2937" alt="Top Languages" width="49%">
 
 </div>
 
+Coding profile: [LeetCode - yug_209](https://leetcode.com/u/yug_209/)
 
-
-# 🌐 Connect
-
-<div align="center">
-
-<a href="https://yugkhatri04.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/yug04/">
-<img src="https://img.shields.io/badge/LinkedIn-Yug%20Khatri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/yugg04">
-<img src="https://img.shields.io/badge/GitHub-yugg04-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:yugkhatri209@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Artificial+Intelligence+%7C+Machine+Learning;Generative+AI+%7C+RAG+%7C+NLP;Build+%E2%80%A2+Learn+%E2%80%A2+Solve+%E2%80%A2+Ship"/>
-
-</div>
-
-<br>
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:0F172A,35:312E81,65:6D28D9,100:06B6D4&animation=twinkling"/>
+[Portfolio](https://yugkhatri04.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/yug04/) &nbsp;·&nbsp; [GitHub](https://github.com/yugg04) &nbsp;·&nbsp; [Email](mailto:yugkhatri209@gmail.com)
+
+If you have an internship, an AI collaboration, or a project to discuss, reach out by email or LinkedIn.
 
 </div>
