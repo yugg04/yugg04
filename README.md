@@ -1,6 +1,6 @@
 <div align="center">
 
-$$ \color{#B45309}{\textsf{\Huge Yug\ Khatri}} $$
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FEFDF8&height=200&text=Yug%20Khatri&fontSize=90&fontColor=B45309&fontAlignY=50" alt="Yug Khatri" width="100%">
 
 **Computer Engineering Student | AI / ML Developer**
 
